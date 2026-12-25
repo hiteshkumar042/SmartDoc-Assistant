@@ -1,8 +1,8 @@
-# 🧠 DocuMind AI – Chat with Your Documents
+🧠 SmartDoc-Assistant – Chat with Your Documents
 
-**DocuMind AI** is a Python-based PDF Question Answering application built using Retrieval-Augmented Generation (RAG). It allows users to upload PDF documents, ask questions about their content, and receive AI-generated answers based on relevant information retrieved directly from those documents.
+SmartDoc-Assistant is a Python-based PDF Question Answering application built using Retrieval-Augmented Generation (RAG). It allows users to upload PDF documents, ask questions about their content, and receive AI-generated answers based on relevant information retrieved directly from those documents.
 
-The application combines **LangChain, Cohere, FAISS, and Streamlit** to provide an interactive document question-answering experience.
+The application combines LangChain, Cohere, FAISS, and Streamlit to provide an interactive document question-answering experience.
 
 ---
 
