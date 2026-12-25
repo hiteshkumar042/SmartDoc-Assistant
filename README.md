@@ -253,15 +253,3 @@ and a retrieved-sources section.
 Planned improvement:
     Support exactly five PDF documents and make the displayed sources match
     the exact documents used to generate each answer.
-
-
-Security and Maintenance Notes
-------------------------------
-
-- Never publish the Cohere API key.
-- Keep .env out of public Git repositories.
-- Keep the virtual environment (.venv) out of source control.
-- Keep the FAISS index files available if you want to reuse the saved index.
-- Rebuild the FAISS index after changing the source PDFs or chunking settings.
-- Ensure the same embedding model and compatible settings are used when
-  creating and loading the FAISS database.
