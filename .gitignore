@@ -5,3 +5,4 @@ __pycache__/
 data/uploads/
 vector_store/
 *.pyc
+PROJECT_GUIDE.md
