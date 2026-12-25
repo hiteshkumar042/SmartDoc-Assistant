@@ -8,7 +8,7 @@ Built using Python, Streamlit, LangChain, Cohere, and FAISS, the application ret
 
 ## 🚀 Live Application
 
-**Try SmartDoc-Assistant:** [Your Streamlit App URL]
+**Try SmartDoc-Assistant:** https://hitesh-kumar-smartdoc-assistant.streamlit.app/
 
 ## ✨ Key Features
 
