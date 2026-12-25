@@ -25,8 +25,8 @@ DATA_DIR = BASE_DIR / "data" / "uploads"
 FAISS_PATH = BASE_DIR / "vector_store" / "faiss_index"
 
 st.set_page_config(
-    page_title="PDF RAG Assistant",
-    page_icon="📚",
+    page_title="SmartDoc-Assistant",
+    page_icon="✨",
     layout="centered"
 )
 
@@ -64,7 +64,7 @@ st.markdown("""
 # --------------------------------------------------
 
 st.markdown(
-    '<div class="main-title">📚 PDF RAG Assistant</div>',
+    '<div class="main-title">✨ SmartDoc-Assistant</div>',
     unsafe_allow_html=True
 )
 

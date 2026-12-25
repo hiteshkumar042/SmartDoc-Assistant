@@ -1,4 +1,7 @@
 .venv/
-.env
 __pycache__/
+.env
+.streamlit/secrets.toml
+data/uploads/
+vector_store/
 *.pyc
